@@ -1,5 +1,7 @@
 # Solar Tracker
 
+![ESP32](https://img.shields.io/badge/ESP32-B72527?logo=espressif&logoColor=white) ![Solar Tracking](https://img.shields.io/badge/Solar%20Tracking-946419)
+
 An intelligent **dual-axis solar tracking system** that automatically aligns a solar panel toward the sun using light sensors and servo-based motion control. The project is designed as a compact, low-cost, and practical prototype for improving solar panel exposure and efficiency.
 
 ## Project Overview
