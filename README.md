@@ -53,24 +53,20 @@ This closed-loop feedback helps the panel stay aligned with the brightest light 
 
 ### Hardware Prototype
 
-![Solar Tracker Prototype 1](Images/img_1)
+![Solar Tracker Prototype 1](Images/img_1.jpg)
 
-![Solar Tracker Prototype 2](Images/img_2)
-
-### AI Generated Concept
-
-![Solar Tracker AI Concept](Images/Solar_tracker_ai)
+![Solar Tracker Prototype 2](Images/img_2.jpg)
 
 ## Repository Structure
 
 ```bash
 Solar_tracker/
 ├── Images/
-│   ├── img_1
-│   ├── img_2
-│   └── Solar_tracker_ai
+│   ├── img_1.jpg
+│   └── img_2.jpg
+├── LICENSE
 ├── README.md
-└── source code files
+└── solar_tracker.ino
 ```
 
 ## Applications
